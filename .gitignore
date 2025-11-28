@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+
+# Data / outputs
+data/raw/
+data/interim/
+data/processed/
+outputs/
+
+# Model caches (common)
+.cache/
+wandb/
+runs/
+*.pt
+*.bin
+*.safetensors
+*.npz
+
+# OS
+.DS_Store
+Thumbs.db
